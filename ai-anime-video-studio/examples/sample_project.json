@@ -1,0 +1,17 @@
+{
+  "title": "Sample Hindi Anime Episode",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": 1,
+      "duration": 8,
+      "image": "images/scene_001.png",
+      "dialogue": "यह कहानी एक नई दुनिया से शुरू होती है।",
+      "voice": null,
+      "motion": "zoom_in"
+    }
+  ],
+  "music": null
+}
